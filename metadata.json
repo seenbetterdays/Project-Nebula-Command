@@ -1,0 +1,5 @@
+{
+  "name": "Project Nebula Command",
+  "description": "An interactive dashboard for simulating and analyzing disruptions in an interplanetary supply chain network for 'Project Nebula Command'. It uses AI to generate insights and mitigation strategies.",
+  "requestFramePermissions": []
+}
